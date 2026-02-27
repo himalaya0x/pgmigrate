@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "pgmigrate-cli"
+version = "0.1.0"
+description = "Minimal PostgreSQL migration tool in a single file"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = ["psycopg2-binary>=2.9.0"]
+
+[project.scripts]
+pgmigrate = "pgmigrate:main"
